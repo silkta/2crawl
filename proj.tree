@@ -1,0 +1,16 @@
+your_project_folder/
+├── core/
+│   ├── __init__.py
+│   ├── crawler.py
+│   ├── chunker.py
+│   ├── vectorizer.py
+│   └── searcher.py
+├── utils/
+│   ├── __init__.py
+│   └── cache.py
+├── vector_db/
+├── cache/
+├── main.py
+├── services.py
+├── config.py
+└── schemas.py
